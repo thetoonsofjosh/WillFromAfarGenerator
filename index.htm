@@ -170,7 +170,7 @@
 				return;
 			}
 			$.ajax({
-				url: `https://www.acapela-cloud.com/api/command/?voice=${encodeURIComponent(selectedVoice)}&text=${encodeURIComponent(inputText)}&output=stream&type=mp3&samplerate=22050&token=bd8b22e3e5ebbaa05ea0055aec4e16c357c29486`,
+				url: `https://www.acapela-cloud.com/api/command/?voice=${encodeURIComponent(selectedVoice)}&text=${encodeURIComponent(inputText)}&output=stream&type=mp3&samplerate=22050&token=2d7431a98d25e7e31959c5a9ab9e1b7880cdf8dc`,
 				method: 'GET',
 				success: function (data, status, xhr) {
 					if (xhr.status === 200) {
